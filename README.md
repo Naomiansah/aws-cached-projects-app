@@ -8,7 +8,7 @@ The goal is to reduce database load and improve performance using caching.
 
 ## Architecture
 
-![Architecture](./architecture.png)
+![Architecture](./app/IMAGES/architecture.png)
 
 ## Technologies Used
 
@@ -83,25 +83,25 @@ JSON list of projects from database (or cache)
 
 ### 1. EC2 Instance Running
 
-![EC2](./IMAGES/ec2-running.png)
+![EC2](./app/IMAGES/ec2-running.png)
 
 ---
 
 ### 2. RDS Database (Projects Table)
 
-![RDS](./IMAGES/rds-data.png)
+![RDS](./app/IMAGES/rds-data.png)
 
 ---
 
 ### 3. Redis Cache (ElastiCache)
 
-![Redis](./MAGES/redis-cache.png)
+![Redis](./app/IMAGES/redis-cache.png)
 
 ---
 
 ### 4. API Response (/projects)
 
-![API](./IMAGES/api-response.png)
+![API](./app/IMAGES/api-response.png)
 
 ---
 
@@ -110,7 +110,7 @@ JSON list of projects from database (or cache)
 - First request → **Serving from MySQL**
 - Subsequent requests → **Serving from Redis**
 
-![Logs](./images/cache-logs.png)
+![Logs](./app/IMAGES/cache-logs.png)
 
 ## Performance Insight
 
