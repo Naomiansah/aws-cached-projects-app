@@ -83,25 +83,25 @@ JSON list of projects from database (or cache)
 
 ### 1. EC2 Instance Running
 
-![EC2](./images/ec2-running.png)
+![EC2](./IMAGES/ec2-running.png)
 
 ---
 
 ### 2. RDS Database (Projects Table)
 
-![RDS](./images/rds-data.png)
+![RDS](./IMAGES/rds-data.png)
 
 ---
 
 ### 3. Redis Cache (ElastiCache)
 
-![Redis](./images/redis-cache.png)
+![Redis](./MAGES/redis-cache.png)
 
 ---
 
 ### 4. API Response (/projects)
 
-![API](./images/api-response.png)
+![API](./IMAGES/api-response.png)
 
 ---
 
