@@ -87,17 +87,25 @@ JSON list of projects from database (or cache)
 
 ---
 
+
+
 ### 2. RDS Database (Projects Table)
 
 ![RDS](./app/IMAGES/rds-data.png)
 
 ---
 
+
+
+
+
 ### 3. Redis Cache (ElastiCache)
 
 ![Redis](./app/IMAGES/redis-cache.png)
 
 ---
+
+
 
 ### 4. API Response (/projects)
 
@@ -112,6 +120,9 @@ git add .
 - Subsequent requests → **Serving from Redis**
 
 ![Logs](./app/IMAGES/cache-logs.png)
+
+
+
 
 ## Performance Insight
 
