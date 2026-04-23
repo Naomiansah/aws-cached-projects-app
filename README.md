@@ -102,6 +102,7 @@ JSON list of projects from database (or cache)
 ### 4. API Response (/projects)
 
 ![API](./app/IMAGES/api-response.png)
+git add .
 
 ---
 
